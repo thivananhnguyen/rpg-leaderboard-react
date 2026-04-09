@@ -1,0 +1,70 @@
+{
+  "heroes": [
+    {
+      "id": "1",
+      "name": "Lyria",
+      "classe": "Archère",
+      "level": 28,
+      "hp": 80,
+      "isAlive": true,
+      "questsCompleted": 5
+    },
+    {
+      "id": "2",
+      "name": "Theron",
+      "classe": "Paladin",
+      "level": 45,
+      "hp": 100,
+      "isAlive": true,
+      "questsCompleted": 12
+    },
+    {
+      "id": "3",
+      "name": "Zara",
+      "classe": "Nécromancienne",
+      "level": 33,
+      "hp": 60,
+      "isAlive": false,
+      "questsCompleted": 7
+    },
+    {
+      "id": "4",
+      "name": "Brom",
+      "classe": "Guerrier",
+      "level": 20,
+      "hp": 120,
+      "isAlive": true,
+      "questsCompleted": 3
+    },
+    {
+      "id": "5",
+      "name": "Sylven",
+      "classe": "Druide",
+      "level": 38,
+      "hp": 90,
+      "isAlive": true,
+      "questsCompleted": 9
+    },
+    {
+      "name": "test",
+      "classe": "Archère",
+      "level": 1,
+      "hp": "63",
+      "isAlive": true,
+      "questsCompleted": 0,
+      "id": "BHhHfoWuzE0"
+    }
+  ],
+  "quests": [
+    {
+      "id": "4",
+      "title": "Crypte Oubliée",
+      "rarity": "Légendaire",
+      "reward": "300 po",
+      "content": "Tuer le dragon Smaug et récupérer le trésor d'Erebor.",
+      "diff": "⭐⭐⭐⭐",
+      "xp": 150
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
