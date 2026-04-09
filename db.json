@@ -6,8 +6,7 @@
       "classe": "Archère",
       "level": 28,
       "hp": 80,
-      "isAlive": true,
-      "questsCompleted": 5
+      "isAlive": true
     },
     {
       "id": "2",
@@ -15,8 +14,7 @@
       "classe": "Paladin",
       "level": 45,
       "hp": 100,
-      "isAlive": true,
-      "questsCompleted": 12
+      "isAlive": true
     },
     {
       "id": "3",
@@ -24,8 +22,7 @@
       "classe": "Nécromancienne",
       "level": 33,
       "hp": 60,
-      "isAlive": false,
-      "questsCompleted": 7
+      "isAlive": false
     },
     {
       "id": "4",
@@ -33,8 +30,7 @@
       "classe": "Guerrier",
       "level": 20,
       "hp": 120,
-      "isAlive": true,
-      "questsCompleted": 3
+      "isAlive": true
     },
     {
       "id": "5",
@@ -42,8 +38,7 @@
       "classe": "Druide",
       "level": 38,
       "hp": 90,
-      "isAlive": true,
-      "questsCompleted": 9
+      "isAlive": true
     },
     {
       "name": "test",
@@ -51,7 +46,6 @@
       "level": 1,
       "hp": "63",
       "isAlive": true,
-      "questsCompleted": 0,
       "id": "BHhHfoWuzE0"
     }
   ],

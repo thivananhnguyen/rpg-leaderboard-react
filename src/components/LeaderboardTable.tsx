@@ -62,8 +62,7 @@ function LeaderboardTable({ paged, sortBy, classFilter, search, page, totalPages
         <tbody>
           {paged.map((hero, i) => {
             const globalIndex = (page - 1) * PAGE_SIZE + i;
-            const sessionQuests = completedQuests[hero.id] ?? 0;
-            const questCount = (hero.questsCompleted ?? 0) + sessionQuests;
+            const questCount = completedQuests[hero.id] ?? 0;
             return (
               <tr
                 key={hero.id}
@@ -103,7 +102,7 @@ function LeaderboardTable({ paged, sortBy, classFilter, search, page, totalPages
                   </span>
                 </td>
                 <td className="status-cell">
-                  <span className={`status-badge-leaderboard ${hero.isAlive ? 'badge-alive' : 'badge-dead'}`}>
+                  <span className={`status-badge ${hero.isAlive ? 'badge-alive' : 'badge-dead'}`}>
                     <span aria-hidden="true">{hero.isAlive ? '✅ ' : '💀 '}</span>
                     {hero.isAlive ? 'Vivant' : 'Mort'}
                   </span>
