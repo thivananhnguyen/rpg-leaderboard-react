@@ -1446,9 +1446,6 @@ td .status-badge-leaderboard {
 }
 
 /* ───── Smooth Animations on Sort ───── */
-/* .leaderboard-table tbody tr {
-  animation: rowFadeIn 0.3s ease both;
-} */
 
 @keyframes rowFadeIn {
   from {

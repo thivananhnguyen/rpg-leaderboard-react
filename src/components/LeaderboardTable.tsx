@@ -102,7 +102,7 @@ function LeaderboardTable({ paged, sortBy, classFilter, search, page, totalPages
                   </span>
                 </td>
                 <td className="status-cell">
-                  <span className={`status-badge ${hero.isAlive ? 'badge-alive' : 'badge-dead'}`}>
+                  <span className={`status-badge-leaderboard ${hero.isAlive ? 'badge-alive' : 'badge-dead'}`}>
                     <span aria-hidden="true">{hero.isAlive ? '✅ ' : '💀 '}</span>
                     {hero.isAlive ? 'Vivant' : 'Mort'}
                   </span>
